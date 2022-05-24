@@ -1,1 +1,1 @@
-InvalidNoah &copy; ![gg](https://www.verany.de/assets/images/VeranyLogo.png)
+InvalidNoah &copy; <br> ![Game3](https://www.verany.de/old/img/tylix.png)
